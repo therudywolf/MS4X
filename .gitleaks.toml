@@ -1,0 +1,19 @@
+title = "therudywolf gitleaks"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "wireguard-key"
+description = "WireGuard PrivateKey / PresharedKey"
+regex = '''(?i)(?:PrivateKey|PresharedKey)\s*=\s*[A-Za-z0-9+/]{43}='''
+keywords = ["privatekey", "presharedkey"]
+
+[allowlist]
+description = "Example files and this config"
+paths = [
+  '''\.env\.example$''',
+  '''\.env\..*\.example$''',
+  '''secrets\.h\.example$''',
+  '''\.gitleaks\.toml$''',
+]
