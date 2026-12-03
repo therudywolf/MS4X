@@ -1,27 +1,35 @@
 MS4X
-Copyright 2026 rudywolf (WOLF4X)
+Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)
 https://github.com/therudywolf/MS4X
 
 Reverse engineering, tools and documentation for the Siemens MS42 (0110C6) and MS43
 (430069) engine control units of the BMW M52TU and M54 engines.
 
-Licences
-  Code (tools/, tests/, .github/workflows/): Apache License 2.0, see LICENSE.
-  Documentation (docs/, README.md, CHANGELOG.md, CONTRIBUTING.md) and data
-  (tests/ms4x_images.txt): CC BY-SA 4.0, see LICENSE-docs.
+Licence
+  Everything in this repository (tools/, tests/, docs/, README.md, CHANGELOG.md, CONTRIBUTING.md,
+  the list tests/ms4x_images.txt, the workflow in .github/) is under the PolyForm Noncommercial
+  License 1.0.0, see LICENSE: use, copy, change and share for noncommercial purposes; no commercial use.
+  Whoever gets a copy of any part of it gets the licence text or its URL
+  (https://polyformproject.org/licenses/noncommercial/1.0.0)
+  and the line above that begins with "Required Notice:". Say what you changed.
 
-Attribution
-  Anyone who copies, publishes or builds on this work (a tool, a document
-  or a part of them) credits the author as
+Earlier terms
+  Until 3 December 2026 the repository was distributed under the Apache License 2.0 (code) and
+  CC BY-SA 4.0 (documents and data). Copies obtained before the change stay under those terms.
+  The last commit under them: 1c54a0f8abda34ad01738e97d4a32d57d3ba35ad
 
-      rudywolf, https://github.com/therudywolf/MS4X
-
-  keeps this NOTICE file with the code, keeps the licence and credit lines in the
-  documents and in files that carry them in their header, and says what was changed.
-
-Not covered
+Not covered by this licence
   The WOLF4X name and logo (assets/) are not licensed for reuse.
-  Firmware of Siemens and BMW is not part of this repository and is not covered by
-  these licences. Siemens, Continental and BMW are trademarks of their owners; this
-  project is not affiliated with them, nor with the MS4X wiki (ms4x.net) or the
-  ms4x-net project, whose definitions and patchlists it builds on.
+  Firmware of Siemens and BMW is not part of this repository and is not covered by this licence.
+  Siemens, Continental and BMW are trademarks of their owners; this project is not affiliated
+  with them, nor with the MS4X wiki (ms4x.net) or the ms4x-net project.
+  ms4x-net (github.com/ms4x-net/ms42 and /ms43): the stock images the tests run on are downloaded
+  from there at a pinned commit for the run and never stored here (tests/ms4x_images.txt lists
+  their names and SHA-256). Those repositories, with their definitions and patchlists, are the
+  work of their authors under their own licence (GPL-3.0). Nothing of them is copied into this
+  repository: the table of patches that share bytes in document 02 gives the names of a few
+  community patches only to identify them, and the shared address ranges are our own result.
+  Infineon: the names and addresses of the special function registers of the C167CR in
+  tools/c166.py are taken from table 22-4 of the C167CR Derivatives User's Manual V3.1 (facts of
+  the chip); the manual is not part of this repository.
+  TunerPro RT and its XDF format are not part of this repository.

@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)
 """
-Repository rules of MS4X by rudywolf. License: Apache-2.0 (LICENSE, NOTICE).
+Repository rules of MS4X by Rudy Wolf. License: PolyForm Noncommercial 1.0.0 (LICENSE, NOTICE).
 
   python3 tests/test_repo.py
   python3 -m unittest discover -s tests -v
 
 What must hold before anything else is added: no firmware images or dumps in the tree, nothing that
 looks like a BMW / Alpina VIN in the text files, the documents in docs/en and docs/ru come in pairs,
-the licence files are the official texts and NOTICE carries the credit, every script has an SPDX line,
+the licence is the official text and LICENSE and NOTICE carry the Required Notice, every script has an SPDX line,
 relative links in the Markdown files point to files that exist.
 """
-import os, re, unittest
+import hashlib, os, re, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CREDIT = "rudywolf, https://github.com/therudywolf/MS4X"
+REQUIRED_NOTICE = "Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)"
+# SHA-256 of the official text of the PolyForm Noncommercial License 1.0.0 (polyformproject.org), LF line ends, one final newline
+POLYFORM_NC_SHA256 = "c0ea4a896d2c8c394b29f9427589996db826cd501c512279ff0ed3ef48fabbe5"
 VIN_LIKE = re.compile(r"\bW(?:BA|BS|BX|BY|AP)[A-HJ-NPR-Z0-9]{14}\b")    # BMW, BMW M, BMW SAV / i, Alpina
 FIRMWARE_EXT = {".bin", ".hex", ".ori", ".mod", ".img", ".eep", ".s19", ".srec", ".a2l", ".ols", ".kp"}
 DUMP_SIZES = {0x8000, 0x40000, 0x80000}                                   # partial 32K, 256K, full 512K
@@ -73,16 +76,23 @@ class TestRepository(unittest.TestCase):
         self.assertEqual(en, ru)
 
     def test_licence_and_credit(self):
-        # code: Apache-2.0 with the credit in NOTICE; documents and data: CC BY-SA 4.0 (NOTICE)
-        self.assertTrue(read("LICENSE").lstrip().startswith("Apache License"))
-        self.assertIn("Version 2.0, January 2004", read("LICENSE"))
-        self.assertIn("Attribution-ShareAlike 4.0 International Public License", read("LICENSE-docs"))
-        self.assertIn(CREDIT, read("NOTICE"))
+        # everything under PolyForm Noncommercial 1.0.0: the official text, the Required Notice in LICENSE and NOTICE
+        lic = read("LICENSE")
+        head, sep, body = lic.partition("# PolyForm Noncommercial License 1.0.0")
+        self.assertTrue(sep, "LICENSE is not the PolyForm Noncommercial License 1.0.0")
+        self.assertEqual(head.strip(), REQUIRED_NOTICE)
+        official = (sep + body).replace("\r\n", "\n").strip() + "\n"
+        self.assertEqual(hashlib.sha256(official.encode("utf-8")).hexdigest(), POLYFORM_NC_SHA256)
+        self.assertIn(REQUIRED_NOTICE, read("NOTICE"))
+        self.assertFalse(os.path.exists(os.path.join(ROOT, "LICENSE-docs")))
+        self.assertIn("license: PolyForm-Noncommercial-1.0.0", read("CITATION.cff"))
         self.assertIn("https://github.com/therudywolf/MS4X", read("CITATION.cff"))
         for p in tree():
             if p.endswith(".py"):
                 with self.subTest(file=rel(p)):
-                    self.assertIn("SPDX-License-Identifier: Apache-2.0", read(p))
+                    t = read(p)
+                    self.assertIn("SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0", t)
+                    self.assertIn(REQUIRED_NOTICE, t)
 
     def test_relative_links(self):
         link = re.compile(r'\]\(([^)\s]+)\)|(?:src|srcset|href)="([^"]+)"')

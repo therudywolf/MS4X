@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)
 """
-Tests of tools/c166.py. Part of the MS4X repository. License: Apache-2.0 (LICENSE, NOTICE),
-credit: rudywolf, https://github.com/therudywolf/MS4X.
+Tests of tools/c166.py. Part of the MS4X repository. License: PolyForm Noncommercial 1.0.0 (LICENSE, NOTICE),
+credit: Rudy Wolf, https://github.com/therudywolf/MS4X.
 
   python3 tests/test_c166.py
   MS4X_IMAGES=<dir with ms42/ and ms43/> python3 tests/test_c166.py
