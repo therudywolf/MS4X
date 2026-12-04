@@ -18,8 +18,7 @@
   <img src="https://img.shields.io/badge/engine-M52TU%20%2F%20M54-1f6feb" alt="Engine">
   <a href="https://github.com/therudywolf/MS4X/actions/workflows/tests.yml"><img src="https://github.com/therudywolf/MS4X/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
   <img src="https://img.shields.io/badge/docs-EN%20%7C%20RU-brightgreen" alt="Docs">
-  <img src="https://img.shields.io/badge/docs%20%26%20data-CC%20BY--SA%204.0-blue" alt="Licence docs">
-  <img src="https://img.shields.io/badge/code-Apache%202.0-blue" alt="Licence code">
+  <img src="https://img.shields.io/badge/licence-PolyForm%20Noncommercial%201.0.0-blue" alt="Licence: PolyForm Noncommercial 1.0.0">
   <a href="https://boosty.to/therudywolf"><img src="https://img.shields.io/badge/support-Boosty-f15f2c" alt="Support on Boosty"></a>
 </p>
 
@@ -79,7 +78,7 @@ tests/               test_repo.py: the repository rules; test_c166.py, test_ms4x
                      all run on every pull request
 assets/              logo
 .github/             issue and pull request templates, funding link, tests workflow
-LICENSE, LICENSE-docs Apache-2.0 for the code, CC BY-SA 4.0 for documents and data
+LICENSE              PolyForm Noncommercial 1.0.0 for the whole repository
 NOTICE, CITATION.cff  the credit to keep, a ready citation
 SECURITY.md          how to report a dangerous error privately
 ```
@@ -90,16 +89,17 @@ This is hobby reverse engineering of a safety-relevant control unit. It may be i
 
 ### Licence
 
-Use, share and build on everything here, commercially too, **on one condition: credit the author**:
+**[PolyForm Noncommercial License 1.0.0](LICENSE)** (SPDX: `PolyForm-Noncommercial-1.0.0`) for the whole repository, except what [`NOTICE`](NOTICE) lists as not covered. It is a *source-available* licence, not an open-source one: the code and documents are public and you may use them, but not to make money.
 
-> **rudywolf, https://github.com/therudywolf/MS4X**
+In plain words (the text of [`LICENSE`](LICENSE) is what counts):
 
-| What | Licence | What the credit means in practice |
-|---|---|---|
-| Code: `tools/`, `tests/` | [Apache License 2.0](LICENSE) | copies and derived tools keep [`NOTICE`](NOTICE) with the credit and say what was changed |
-| Documents and data | [CC BY-SA 4.0](LICENSE-docs) | copies and adaptations credit the author, link the licence, say what was changed and stay under CC BY-SA 4.0 |
+- **You can** read, run, copy, change and share it for any non-commercial purpose: hobby, your own car, study, research, charities, schools, public and government bodies.
+- **Keep the credit.** The line `Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)` goes with every copy and every copy of your changes ([`NOTICE`](NOTICE)), together with the licence text or its URL; say what you changed.
+- **You cannot** sell it, build it into a paid product or service, or use it in a business (a paid tune built on these tools, for example). Anything beyond the licence: write to me, contacts above.
 
 The WOLF4X name and logo are not licensed for reuse; firmware of Siemens and BMW is not part of this repository ([`NOTICE`](NOTICE)). GitHub offers a ready citation under "Cite this repository" ([`CITATION.cff`](CITATION.cff)).
+
+**Earlier versions.** Until 3 December 2026 this repository was distributed under Apache-2.0 (code) and CC BY-SA 4.0 (documents and data). The change takes nothing back: copies obtained before it stay under those licences for whoever holds them. The texts as they were are in the history; the last commit under them is [`1c54a0f`](https://github.com/therudywolf/MS4X/tree/1c54a0f8abda34ad01738e97d4a32d57d3ba35ad).
 
 ### Credits
 
@@ -109,7 +109,7 @@ AI tools are used for parts of the disassembly, cross-checking and writing. Ever
 
 ### Support the work
 
-Unpaid hobby research: code disassembled instruction by instruction, every finding checked against the binaries and, wherever possible, on a real car. Everything here stays free and open. If it saved you time, money or an engine, support it on **[Boosty: boosty.to/therudywolf](https://boosty.to/therudywolf)**.
+Unpaid hobby research: code disassembled instruction by instruction, every finding checked against the binaries and, wherever possible, on a real car. Everything here stays free to read and to use non-commercially. If it saved you time, money or an engine, support it on **[Boosty: boosty.to/therudywolf](https://boosty.to/therudywolf)**.
 
 ### Custom work
 
@@ -163,7 +163,7 @@ tests/               test_repo.py: правила репозитория; test_c
                      каждом pull request
 assets/              логотип
 .github/             шаблоны issue и pull request, ссылка на поддержку, тесты
-LICENSE, LICENSE-docs Apache-2.0 на код, CC BY-SA 4.0 на документы и данные
+LICENSE              PolyForm Noncommercial 1.0.0 на весь репозиторий
 NOTICE, CITATION.cff  указание автора, которое нужно сохранять, готовая ссылка для цитирования
 SECURITY.md          как лично сообщить об опасной ошибке
 ```
@@ -174,16 +174,17 @@ SECURITY.md          как лично сообщить об опасной ош
 
 ### Лицензия
 
-Всё здесь можно использовать, распространять и дорабатывать, в том числе в коммерческих целях, **при одном условии: указывать автора**:
+На весь репозиторий — **[PolyForm Noncommercial License 1.0.0](LICENSE)** (SPDX: `PolyForm-Noncommercial-1.0.0`), кроме того, что [`NOTICE`](NOTICE) называет не охваченным. Это *source-available*, а не «открытая» лицензия в смысле OSI: код и документы выложены, ими можно пользоваться, но не ради заработка.
 
-> **rudywolf, https://github.com/therudywolf/MS4X**
+Простыми словами (решает текст [`LICENSE`](LICENSE)):
 
-| Что | Лицензия | Что значит указание автора на деле |
-|---|---|---|
-| Код: `tools/`, `tests/` | [Apache License 2.0](LICENSE) | копии и производные инструменты сохраняют [`NOTICE`](NOTICE) с указанием автора и сообщают, что изменено |
-| Документы и данные | [CC BY-SA 4.0](LICENSE-docs) | копии и переработки указывают автора, дают ссылку на лицензию, сообщают, что изменено, и выходят под CC BY-SA 4.0 |
+- **Можно** читать, запускать, копировать, менять и передавать дальше в любых некоммерческих целях: хобби, своя машина, учёба, исследования, благотворительные организации, школы и вузы, государственные и общественные учреждения.
+- **Указывать автора.** Строка `Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)` идёт с каждой копией и с каждой копией ваших изменений ([`NOTICE`](NOTICE)), вместе с текстом лицензии или ссылкой на него; скажите, что вы изменили.
+- **Нельзя** продавать, встраивать в платный продукт или сервис и использовать в бизнесе (например, платный тюн на этих инструментах). Что-то сверх лицензии: пишите мне, контакты выше.
 
 Имя и логотип WOLF4X для повторного использования не лицензируются; прошивок Siemens и BMW в репозитории нет ([`NOTICE`](NOTICE)). Готовая ссылка для цитирования — кнопка «Cite this repository» на GitHub ([`CITATION.cff`](CITATION.cff)).
+
+**Прежние версии.** До 3 декабря 2026 года репозиторий распространялся под Apache-2.0 (код) и CC BY-SA 4.0 (документы и данные). Изменение ничего не отбирает: копии, полученные раньше, остаются под этими лицензиями у кого бы они ни были. Тексты в прежнем виде лежат в истории; последний коммит под ними — [`1c54a0f`](https://github.com/therudywolf/MS4X/tree/1c54a0f8abda34ad01738e97d4a32d57d3ba35ad).
 
 ### Благодарности
 
@@ -193,7 +194,7 @@ SECURITY.md          как лично сообщить об опасной ош
 
 ### Поддержать
 
-Это хобби-исследование без бюджета: код разбирается инструкция за инструкцией, каждая находка проверяется по бинарникам и, где можно, на живой машине. Всё здесь остаётся бесплатным и открытым. Если это сэкономило вам время, деньги или мотор, поддержите на **[Boosty: boosty.to/therudywolf](https://boosty.to/therudywolf)**.
+Это хобби-исследование без бюджета: код разбирается инструкция за инструкцией, каждая находка проверяется по бинарникам и, где можно, на живой машине. Всё здесь остаётся бесплатным для чтения и некоммерческого использования. Если это сэкономило вам время, деньги или мотор, поддержите на **[Boosty: boosty.to/therudywolf](https://boosty.to/therudywolf)**.
 
 ### Работа на заказ
 

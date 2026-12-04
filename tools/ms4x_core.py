@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)
 """
 ms4x_core.py: what is in an MS42 0110C6 or MS43 430069 image, read before anything is written to it.
-Part of the MS4X repository. License: Apache-2.0 (LICENSE, NOTICE), credit: rudywolf, https://github.com/therudywolf/MS4X.
+Part of the MS4X repository. License: PolyForm Noncommercial 1.0.0 (LICENSE, NOTICE), credit: Rudy Wolf, https://github.com/therudywolf/MS4X.
 
   python3 tools/ms4x_core.py info IMAGE [--patchlist XDF ...] [--stock IMAGE] [--json]
 
