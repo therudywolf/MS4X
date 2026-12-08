@@ -5,8 +5,6 @@
 <a name="english"></a>
 ## English
 
-**New material is paused** (README, Status). Corrections of errors with evidence are still welcome and will be answered.
-
 ### What is welcome
 
 - Dangerous errors (a wrong address or a misread routine that can damage an engine): report them privately first, see [`SECURITY.md`](SECURITY.md).
@@ -56,8 +54,6 @@ A pull request is accepted under the licences of this repository: code (`tools/`
 
 <a name="русский"></a>
 ## Русский
-
-**Новое наполнение на паузе** (README, «Статус»). Исправления ошибок с доказательствами по-прежнему принимаются, на них отвечу.
 
 ### Что приветствуется
 
