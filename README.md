@@ -59,6 +59,8 @@ The gearbox side lives in [gs860-5hp19](https://github.com/therudywolf/gs860-5hp
 
 ### Quick start
 
+**Requirements:** Python 3 (CI runs 3.12) and the standard library only; no packages to install.
+
 ```bash
 python3 tools/ms4x_core.py info my_dump.bin                              # program, checksums, stock or not, free area
 python3 tools/ms4x_core.py info my_dump.bin --patchlist patchlist.xdf    # which community patches are applied, and how
@@ -142,6 +144,8 @@ Want a custom tune for the **MS42 / MS43**, a custom tune of the **5HP19** gearb
 Коробочная часть — в [gs860-5hp19](https://github.com/therudywolf/gs860-5hp19).
 
 ### Быстрый старт
+
+**Требования:** Python 3 (CI гоняет 3.12) и только стандартная библиотека; ставить пакеты не нужно.
 
 ```bash
 python3 tools/ms4x_core.py info my_dump.bin                              # программа, суммы, заводская ли, свободная область

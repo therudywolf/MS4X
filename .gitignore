@@ -39,3 +39,11 @@ Thumbs.db
 id_rsa*
 id_ed25519*
 *.kdbx
+*.session
+*.session-journal
+*.jks
+*.keystore
+*.key
+*.ovpn
+wg*.conf
+google-services.json
