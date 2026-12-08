@@ -13,7 +13,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-paused-lightgrey" alt="Status: paused">
   <img src="https://img.shields.io/badge/ECU-Siemens%20MS42%200110C6%20%2F%20MS43%20430069-0066B1" alt="ECU">
   <img src="https://img.shields.io/badge/engine-M52TU%20%2F%20M54-1f6feb" alt="Engine">
   <a href="https://github.com/therudywolf/MS4X/actions/workflows/tests.yml"><img src="https://github.com/therudywolf/MS4X/actions/workflows/tests.yml/badge.svg" alt="tests"></a>
@@ -38,10 +37,6 @@
 ## English
 
 The **Siemens MS42** and **MS43** are the engine control units (DME) of the BMW M52TU and M54 straight sixes in the E39, E46, E38, E53 and Z3. Their factory maps are described by the [MS4X wiki](https://www.ms4x.net) and extended by its community patchlists. What was missing is the layer below the maps: a toolchain for the C167 core that reads the actual program, and a plain account of how the ECU checks what it is given. That is what this repository is: a disassembler and an assembler for both programs, a checker that tells what is in an image before anything is written to it, and documents that say where the facts come from. It is built the way the gearbox work in [gs860-5hp19](https://github.com/therudywolf/gs860-5hp19) is: every number checked against the binaries, reproducible, tested on every pull request.
-
-### Status: paused
-
-As of 30 October 2026 I am not adding new material here. There has been next to no demand or response, and this is unpaid work that does not pay for itself. What is here stays up and stays correct: error reports are read and fixed, the tests keep running. Custom work goes on as usual, see [Custom work](#custom-work). If this repository is useful to you, a star, an issue with your results or support on [Boosty](https://boosty.to/therudywolf) is what tells me it is worth picking up again.
 
 ### What is here
 
@@ -122,10 +117,6 @@ Want a custom tune for the **MS42 / MS43**, a custom tune of the **5HP19** gearb
 ## Русский
 
 **Siemens MS42** и **MS43** — блоки управления мотором (DME) рядных шестёрок BMW M52TU и M54 на E39, E46, E38, E53 и Z3. Их заводские карты описаны в [вики MS4X](https://www.ms4x.net) и дополнены патчлистами сообщества. Не хватало слоя под картами: инструментов для ядра C167, которые читают саму программу, и внятного рассказа о том, как блок проверяет то, что ему дали. Это и есть этот репозиторий: дизассемблер и ассемблер для обеих программ, проверялка, которая говорит, что лежит в образе, прежде чем в него что-то писать, и документы, где у каждого факта есть источник. Сделано так же, как работа по коробке в [gs860-5hp19](https://github.com/therudywolf/gs860-5hp19): каждое число сверено по бинарникам, воспроизводимо, проверяется в каждом pull request.
-
-### Статус: пауза
-
-С 30 октября 2026 года новое сюда не добавляю. Запроса и отклика почти нет, а это неоплачиваемая работа, которая себя не окупает. То, что здесь есть, остаётся и поддерживается в верном виде: сообщения об ошибках читаю и исправляю, тесты продолжают работать. Работа на заказ идёт как обычно, см. [Работа на заказ](#работа-на-заказ). Если репозиторий вам полезен, звезда, issue с вашими результатами или поддержка на [Boosty](https://boosty.to/therudywolf) — то, по чему я пойму, что к нему стоит вернуться.
 
 ### Что здесь есть
 
