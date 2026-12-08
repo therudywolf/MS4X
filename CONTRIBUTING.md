@@ -37,7 +37,7 @@
 python3 tests/test_repo.py
 ```
 
-The tests check the repository rules: no firmware images or dumps in the tree, nothing that looks like a VIN, the documents in `docs/en` and `docs/ru` come in pairs, the licence files and the credit, an SPDX line in every script, relative links of the README files. GitHub Actions runs them on every pull request and on every push to `main`. Tests of the tools come with the tools.
+The tests check the repository rules: no firmware images or dumps in the tree, nothing that looks like a VIN, the documents in `docs/en` and `docs/ru` come in pairs, the licence text and the Required Notice, an SPDX line in every script, relative links of the README files. GitHub Actions runs them on every pull request and on every push to `main`. Tests of the tools come with the tools.
 
 ### Style
 
@@ -45,7 +45,7 @@ Same as the docs of [gs860-5hp19](https://github.com/therudywolf/gs860-5hp19): a
 
 ### Licence of contributions
 
-A pull request is accepted under the licences of this repository: code (`tools/`, `tests/`) under Apache-2.0, documents and data under CC BY-SA 4.0 ([`NOTICE`](NOTICE)). Material taken from elsewhere comes with its source and a compatible licence.
+A pull request is accepted under the licence of this repository, PolyForm Noncommercial License 1.0.0 ([`LICENSE`](LICENSE)). By sending one you confirm that the work is yours or that you may share it, and you also give the maintainer a perpetual, worldwide, free and irrevocable right to use, change, sublicense and relicense your contribution as part of this project, so that the terms can change again without asking every contributor. Material taken from elsewhere comes with its source and a licence that allows this; copies of files of GPL-licensed projects are not accepted.
 
 ### Collaborators with write access
 
@@ -89,7 +89,7 @@ A pull request is accepted under the licences of this repository: code (`tools/`
 python3 tests/test_repo.py
 ```
 
-Тесты проверяют правила репозитория: в дереве нет образов прошивок и дампов, нет ничего похожего на VIN, документы в `docs/en` и `docs/ru` идут парами, файлы лицензий и указание автора на месте, в каждом скрипте есть строка SPDX, относительные ссылки README ведут на существующие файлы. GitHub Actions запускает их в каждом pull request и при каждом push в `main`. Тесты инструментов появятся вместе с инструментами.
+Тесты проверяют правила репозитория: в дереве нет образов прошивок и дампов, нет ничего похожего на VIN, документы в `docs/en` и `docs/ru` идут парами, текст лицензии и Required Notice на месте, в каждом скрипте есть строка SPDX, относительные ссылки README ведут на существующие файлы. GitHub Actions запускает их в каждом pull request и при каждом push в `main`. Тесты инструментов появятся вместе с инструментами.
 
 ### Стиль
 
@@ -97,7 +97,7 @@ python3 tests/test_repo.py
 
 ### Лицензия вклада
 
-Pull request принимается под лицензиями репозитория: код (`tools/`, `tests/`) под Apache-2.0, документы и данные под CC BY-SA 4.0 ([`NOTICE`](NOTICE)). Взятое из других источников приходит с указанием источника и совместимой лицензией.
+Pull request принимается под лицензией репозитория, PolyForm Noncommercial License 1.0.0 ([`LICENSE`](LICENSE)). Отправляя его, вы подтверждаете, что работа ваша или вы вправе её передавать, и кроме того даёте владельцу репозитория бессрочное, всемирное, бесплатное и безотзывное право использовать, менять, сублицензировать и перелицензировать ваш вклад в составе этого проекта, чтобы условия можно было менять снова без согласования с каждым автором. Взятое из других источников приходит с указанием источника и лицензией, которая это позволяет; копии файлов проектов под GPL не принимаются.
 
 ### Участникам с правом записи
 
