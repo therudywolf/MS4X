@@ -99,7 +99,7 @@ In plain words (the text of [`LICENSE`](LICENSE) is what counts):
 
 The WOLF4X name and logo are not licensed for reuse; firmware of Siemens and BMW is not part of this repository ([`NOTICE`](NOTICE)). GitHub offers a ready citation under "Cite this repository" ([`CITATION.cff`](CITATION.cff)).
 
-**Earlier versions.** Until 3 December 2026 this repository was distributed under Apache-2.0 (code) and CC BY-SA 4.0 (documents and data). The change takes nothing back: copies obtained before it stay under those licences for whoever holds them. The texts as they were are in the history; the last commit under them is [`1c54a0f`](https://github.com/therudywolf/MS4X/tree/1c54a0f8abda34ad01738e97d4a32d57d3ba35ad).
+**Earlier versions.** Until 3 December 2026 this repository was distributed under Apache-2.0 (code) and CC BY-SA 4.0 (documents and data). The change takes nothing back: copies obtained before it stay under those licences for whoever holds them. The texts as they were are in the history; the last commit under them is [`8863bc4`](https://github.com/therudywolf/MS4X/tree/8863bc4fc167f0355888850c68ffae328eacff7f).
 
 ### Credits
 
@@ -184,7 +184,7 @@ SECURITY.md          как лично сообщить об опасной ош
 
 Имя и логотип WOLF4X для повторного использования не лицензируются; прошивок Siemens и BMW в репозитории нет ([`NOTICE`](NOTICE)). Готовая ссылка для цитирования — кнопка «Cite this repository» на GitHub ([`CITATION.cff`](CITATION.cff)).
 
-**Прежние версии.** До 3 декабря 2026 года репозиторий распространялся под Apache-2.0 (код) и CC BY-SA 4.0 (документы и данные). Изменение ничего не отбирает: копии, полученные раньше, остаются под этими лицензиями у кого бы они ни были. Тексты в прежнем виде лежат в истории; последний коммит под ними — [`1c54a0f`](https://github.com/therudywolf/MS4X/tree/1c54a0f8abda34ad01738e97d4a32d57d3ba35ad).
+**Прежние версии.** До 3 декабря 2026 года репозиторий распространялся под Apache-2.0 (код) и CC BY-SA 4.0 (документы и данные). Изменение ничего не отбирает: копии, полученные раньше, остаются под этими лицензиями у кого бы они ни были. Тексты в прежнем виде лежат в истории; последний коммит под ними — [`8863bc4`](https://github.com/therudywolf/MS4X/tree/8863bc4fc167f0355888850c68ffae328eacff7f).
 
 ### Благодарности
 
