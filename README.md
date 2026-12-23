@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/wolf4x-dark-400.png">
-    <img src="assets/wolf4x-light-400.png" alt="WOLF4X" width="300">
-  </picture>
+  <img src="assets/readme/cover.png" width="720" alt="MS4X · Engine · Siemens MS42 / MS43 · BMW M52TU / M54">
 </p>
 
 <h1 align="center">Siemens MS42 / MS43 · BMW M52TU / M54</h1>
