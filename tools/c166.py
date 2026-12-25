@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+# Required Notice: Copyright (c) 2026 Rudy Wolf (https://github.com/therudywolf)
 """
 c166.py: disassembler, assembler and code walker for the C166 core of the C167 in the Siemens MS42 and MS43.
-Part of the MS4X repository. License: Apache-2.0 (LICENSE, NOTICE), credit: rudywolf, https://github.com/therudywolf/MS4X.
+Part of the MS4X repository. License: PolyForm Noncommercial 1.0.0 (LICENSE, NOTICE), credit: Rudy Wolf, https://github.com/therudywolf/MS4X.
 
 One table of instruction forms serves both directions: whatever the disassembler prints, the assembler turns back
 into the same bytes, and `check` proves it on a whole image. Bytes that are no instruction, and an instruction with

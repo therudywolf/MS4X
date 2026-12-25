@@ -2,6 +2,18 @@
 
 Newest first. Each entry: date and title, then **EN** and **RU** with the same facts.
 
+## 2026-12-03: licence changed to PolyForm Noncommercial 1.0.0
+
+**EN**
+
+- The whole repository moves from Apache-2.0 (code) and CC BY-SA 4.0 (documents and data) to the PolyForm Noncommercial License 1.0.0: read, use, change and share for non-commercial purposes with the credit, no commercial use. `LICENSE` is the official text with the Required Notice line, `LICENSE-docs` is gone, `NOTICE` lists what the licence does not cover (name and logo, firmware, ms4x-net, Infineon), every script carries the SPDX line and the Required Notice, `CITATION.cff` and `CONTRIBUTING.md` follow, `tests/test_repo.py` checks the licence text by hash.
+- Copies obtained before this change stay under the old licences (README, "Licence").
+
+**RU**
+
+- Весь репозиторий переходит с Apache-2.0 (код) и CC BY-SA 4.0 (документы и данные) на PolyForm Noncommercial License 1.0.0: читать, использовать, менять и передавать можно в некоммерческих целях с указанием автора, коммерческое использование нельзя. `LICENSE` теперь официальный текст со строкой Required Notice, `LICENSE-docs` удалён, `NOTICE` перечисляет, чего лицензия не охватывает (имя и логотип, прошивки, ms4x-net, Infineon), в каждом скрипте строка SPDX и Required Notice, `CITATION.cff` и `CONTRIBUTING.md` обновлены, `tests/test_repo.py` проверяет текст лицензии по хэшу.
+- Копии, полученные до этого изменения, остаются под прежними лицензиями (README, «Лицензия»).
+
 ## 2026-11-04: clean start
 
 **EN**
